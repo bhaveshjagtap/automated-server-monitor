@@ -27,3 +27,7 @@ This project demonstrates core Cloud/DevOps practices, including proactive infra
 ```bash
 git clone [https://github.com/yourusername/automated-server-monitor.git](https://github.com/yourusername/automated-server-monitor.git)
 cd automated-server-monitor
+
+**2. Make the script executable**
+chmod +x monitor.sh
+
